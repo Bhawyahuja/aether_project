@@ -48,3 +48,7 @@ changing portion of the chat.
 The provided `test/raid_concurrency_test.dart` file was updated only for lint compliance under the
 required `analysis_options.yaml` (explicit types/final locals/catch typing). Its concurrency
 assertions and execution behavior were not changed.
+<img width="341" height="739" alt="image" src="https://github.com/user-attachments/assets/bef7b079-5c0e-46d8-a647-adf538fa0f8f" />
+<img width="341" height="739" alt="image" src="https://github.com/user-attachments/assets/46f3d7d7-be7a-4b1f-8a32-db0d6f8b9088" />
+
+
